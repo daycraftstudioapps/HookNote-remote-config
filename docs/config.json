@@ -1,11 +1,11 @@
 {
-  "min_supported_version": 12,
+  "min_supported_version": 13,
   "ads_enabled": false,
   "feedback_mode": "form",
   "feedback_form_url_es": "https://airtable.com/app5sp4gyfPR34hBJ/pagKjKw5UBhu8V2SX/form",
   "feedback_form_url_en": "https://airtable.com/app5sp4gyfPR34hBJ/paga5wTucu1hXKV0N/form",
-  "privacy_policy_url_en": "https://hooknoteapp.com/legal_en.html",
-  "privacy_policy_url_es": "https://hooknoteapp.com/legal_es.html",
+  "privacy_policy_url_en": "https://hooknote.javierm.es/legal_en.html",
+  "privacy_policy_url_es": "https://hooknote.javierm.es/legal_es.html",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.hooknote.app",
   "message": {
     "id": "mvp-success-1",
